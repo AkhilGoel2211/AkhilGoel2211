@@ -3,34 +3,26 @@
   <img width="100%" alt="Akhil Goel — a radio telescope watches the stars above a mountain lake" src="assets/observatory.svg">
 </picture>
 
-I work on **Search at [DevRev](https://devrev.ai/)**, figuring out why a result can match every word in a query and still miss the point.
+I work on **Search at [DevRev](https://devrev.ai/)**. Sometimes I hide things, too.
 
-Before that, I built websites with the [Student Union Tech Team](https://github.com/BITS-SU-Tech-Team) at BITS Pilani.
+### Incoming signal
 
-### From the archives
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal.png">
+  <img width="100%" alt="Two groups of radio pulses, tall short tall tall short, then short tall short tall tall" src="assets/signal.svg">
+</picture>
 
-**`01`  [Apollo’s Odyssey](https://github.com/AkhilGoel2211/Apollos_Odyssey)** · Unity / C#<br>
-I took a detour from web development to build a third-person survival game.
-
-**`02`  [Three assets, one portfolio](https://github.com/AkhilGoel2211/Sharpe-Ratio-Optimization)** · Python<br>
-How would you split your money across three assets to get the highest Sharpe ratio?
-
-**`03`  [Same face, different light](https://github.com/AkhilGoel2211/Illumination-Environment-AFR)** · Python<br>
-A study of how facial recognition holds up when the lighting and surroundings change.
-
----
-
-**Incoming signal** &nbsp; `10110 . 01011` &nbsp; · &nbsp; Two binary numbers. One frequency.
+Two binary numbers. One frequency. Can you tune in?
 
 <details>
 <summary>Need a hint?</summary>
 
-Read each half in base 2. The four digits are hiding in my GitHub handle.
+Tall pulses are `1`, short pulses are `0`. Convert each group of five to decimal. Check the last four digits of my GitHub handle.
 
 </details>
 
 <details>
-<summary>Tune in and reveal the transmission</summary>
+<summary>Reveal the transmission</summary>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact.png">

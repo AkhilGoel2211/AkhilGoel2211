@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 50" width="1200" height="150" shape-rendering="crispEdges">
+  <title>Radio transmission in two groups of five pulses</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .scan { animation: scan 6s linear infinite }
+    }
+    @keyframes scan {
+      from { transform: translateX(-40px) }
+      to { transform: translateX(510px) }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path fill="#28264c" d="M0 0h1v1H0z"/>
+    </pattern>
+    <linearGradient id="phosphor">
+      <stop stop-color="#ff947d"/>
+      <stop offset=".5" stop-color="#ffd795"/>
+      <stop offset="1" stop-color="#ff947d"/>
+    </linearGradient>
+    <linearGradient id="tail">
+      <stop stop-color="#fff2bd" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff2bd"/>
+    </linearGradient>
+    <g id="tall">
+      <path d="M-13 -2h2v4h-2zM-9 -5h2V5h-2zM-5 -11h2v22h-2zM-1 -17h2v34h-2zM3 -11h2v22H3zM7 -5h2V5H7zM11 -2h2v4h-2z"/>
+    </g>
+    <g id="short">
+      <path d="M-13 -1h2v2h-2zM-9 -2h2v4h-2zM-5 -4h2v8h-2zM-1 -6h2v12h-2zM3 -4h2v8H3zM7 -2h2v4H7zM11 -1h2v2h-2z"/>
+    </g>
+    <g id="signal" transform="translate(0 25)">
+      <use href="#tall" x="40"/>
+      <use href="#short" x="72"/>
+      <use href="#tall" x="104"/>
+      <use href="#tall" x="136"/>
+      <use href="#short" x="168"/>
+      <use href="#short" x="232"/>
+      <use href="#tall" x="264"/>
+      <use href="#short" x="296"/>
+      <use href="#tall" x="328"/>
+      <use href="#tall" x="360"/>
+    </g>
+    <mask id="bars"><use href="#signal" fill="white"/></mask>
+  </defs>
+  <path fill="#100f28" d="M0 0h400v50H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v50H0z"/>
+  <path stroke="#694780" stroke-dasharray="1 3" d="M8 25H392"/>
+  <path fill="#ae77bd" d="M199 7h2v4h-2zM199 39h2v4h-2z"/>
+  <use href="#signal" fill="url(#phosphor)"/>
+  <g mask="url(#bars)">
+    <path class="scan" fill="url(#tail)" d="M-85 0H0v50h-85z"/>
+  </g>
+  <g class="scan">
+    <path fill="url(#tail)" opacity=".13" d="M-32 0H0v50h-32z"/>
+    <path fill="#fff0ba" opacity=".6" d="M0 0h1v50H0z"/>
+  </g>
+</svg>
