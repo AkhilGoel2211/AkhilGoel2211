@@ -3,7 +3,7 @@
   <img width="100%" alt="Akhil Goel — a radio telescope watches the stars above a mountain lake" src="assets/observatory.svg">
 </picture>
 
-I work on **Search at [DevRev](https://devrev.ai/)**. Sometimes I hide things, too.
+I work on **Platform & Search at [DevRev](https://devrev.ai/)**. Sometimes I hide things, too.
 
 ### Incoming signal
 
