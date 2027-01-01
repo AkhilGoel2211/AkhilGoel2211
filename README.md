@@ -29,8 +29,8 @@ My idea of a good travel guide is someone who starts with “Okay, so there’s 
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact.png">
-  <img width="100%" alt="Two dolphins leap out of the sea under a starry sky" src="assets/contact.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dolphins.png">
+  <img width="100%" alt="Two dolphins leap out of the sea under a starry sky" src="assets/dolphins.svg">
 </picture>
 
 “So long, and thanks for all the fish.”
