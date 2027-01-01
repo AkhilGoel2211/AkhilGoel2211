@@ -3,19 +3,19 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .leap { animation: arc 5.5s linear infinite }
-      .second { animation-delay: -4.4s }
+      .second { animation-delay: -2.75s }
       .glints { animation: ripple 2s ease-in-out infinite alternate }
     }
     @keyframes arc {
-      0%,100% { transform: translate(-80px,85px) rotate(-65deg) }
-      12% { transform: translate(-40px,14px) rotate(-40deg) }
-      18% { transform: translate(-20px,3.5px) rotate(-20deg) }
-      24% { transform: translate(0,0) }
-      30% { transform: translate(20px,3.5px) rotate(20deg) }
-      36% { transform: translate(40px,14px) rotate(40deg) }
-      48% { transform: translate(80px,68px) rotate(65deg) }
-      55% { transform: translate(80px,85px) }
-      70% { transform: translate(-80px,85px) }
+      0%,100% { transform: translate(-80px,62px) rotate(-65deg) }
+      20% { transform: translate(-40px,14px) rotate(-40deg) }
+      30% { transform: translate(-20px,3.5px) rotate(-20deg) }
+      41% { transform: translate(0,0) }
+      53% { transform: translate(20px,3.5px) rotate(20deg) }
+      62% { transform: translate(40px,14px) rotate(40deg) }
+      82% { transform: translate(80px,68px) rotate(65deg) }
+      88% { transform: translate(80px,85px) }
+      94% { transform: translate(-80px,85px) }
     }
     @keyframes ripple { to { transform: translateX(4px); opacity: .5 } }
   </style>

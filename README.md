@@ -5,7 +5,7 @@
 
 Hey, I’m **Akhil**. I work on **Platform & Search at [DevRev](https://devrev.ai/)**.
 
-My reading list is a mix of books about financial markets and absurdist fiction. Sometimes it’s hard to tell which is which.
+I read finance books and absurdist fiction. Sometimes it’s hard to tell which is which.
 
 My idea of a good travel guide is someone who starts with “Okay, so there’s this tiny place…”
 
@@ -16,7 +16,7 @@ My idea of a good travel guide is someone who starts with “Okay, so there’s 
   </picture>
 </a>
 
-[Take the night train to a surprise destination ↗](https://en.wikivoyage.org/wiki/Special:Random#Eat)
+[Take the night train somewhere new ↗](https://en.wikivoyage.org/wiki/Special:Random#Eat)
 
 **If I had one meal in your city, what should I order?** [Send me a postcard 💌](https://github.com/AkhilGoel2211/AkhilGoel2211/issues/new?title=Postcard+from+%5Bcity%5D&body=If+you+have+one+meal+in+%5Bcity%5D%2C+try+%5Bdish%5D+at+%5Bplace%5D.%0A%0AHere%27s+why%3A+)
 
