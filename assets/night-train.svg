@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="198" viewBox="0 0 400 66" shape-rendering="crispEdges">
+  <title>Night train bound for a surprise destination</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #express { animation: eastbound 19s linear infinite }
+    }
+    @keyframes eastbound {
+      to { transform: translateX(480px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#17163c"/>
+      <stop offset=".48" stop-color="#544491"/>
+      <stop offset=".82" stop-color="#e76f8c"/>
+      <stop offset="1" stop-color="#ffb881"/>
+    </linearGradient>
+    <pattern id="windows" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path fill="#ffbc80" d="M1 1h2v2H1z"/>
+    </pattern>
+    <pattern id="viaduct" width="40" height="20" patternUnits="userSpaceOnUse" y="49">
+      <path fill="#0c0d26" d="M0 0h40v20h-5V10h-3V7h-4V5H12v2H8v3H5v10H0z"/>
+      <path fill="#35305c" d="M0 1h40v1H0z"/>
+    </pattern>
+    <g id="pine" fill="#080b20">
+      <path d="M0 0h2v5h2v4h2v3H4v2h3v4h2v3H6v2h4v4h2v4H-10v-4h2v-4h4v-2h-3v-3h2v-4h3v-2h-2V9h2V5h2z"/>
+    </g>
+    <g id="car">
+      <path fill="#1b1737" d="M0 40h46v8H0zM4 37h35v2H4z"/>
+      <path fill="#ff806d" d="M1 38h43v8H1z"/>
+      <path fill="#ffdf97" d="M1 38h43v1H1zM1 45h43v1H1z"/>
+      <path fill="#482644" d="M1 39h43v5H1z"/>
+      <path fill="#ffb96b" d="M3 40h4v3H3zM9 40h4v3H9zM15 40h4v3h-4zM25 40h4v3h-4zM31 40h4v3h-4zM37 40h4v3h-4z"/>
+      <path fill="#fff2bd" d="M9 40h4v3H9zM25 40h4v3h-4zM21 40h2v5h-2z"/>
+      <path fill="#0a0e28" d="M5 47h7v2H5zM33 47h7v2h-7z"/>
+    </g>
+    <g id="train">
+      <use href="#car"/>
+      <use href="#car" x="46"/>
+      <use href="#car" x="92"/>
+      <use href="#car" x="138"/>
+      <path fill="#fff5b5" opacity=".24" d="M191 44l36-6v10h-36z"/>
+      <path fill="#ff806d" d="M181 38h4v2h3v2h2v2h3v3h-12z"/>
+      <path fill="#2c254b" d="M181 39h3v2h2v2h-5z"/>
+      <path fill="#fff8c5" d="M190 44h3v2h-3z"/>
+    </g>
+  </defs>
+  <path fill="url(#dusk)" d="M0 0h400v66H0z"/>
+  <path stroke="#bbb2e3" stroke-dasharray="1 31 1 42 1 17 1 58" d="M4 6H400M25 19H400M-12 27H400"/>
+  <path fill="#fff2bc" d="M74 10h1v5h-1zM72 12h5v1h-5zM273 16h1v5h-1zM271 18h5v1h-5zM361 5h1v5h-1zM359 7h5v1h-5z"/>
+  <path fill="#ffda9c" d="M302 6h10v2h4v3h2v3h2v10h-2v3h-2v3h-4v2h-10v-2h-4v-3h-2v-3h-2V14h2v-3h2V8h4z"/>
+  <path fill="#f89788" d="M294 21h26v2h-26zM296 25h22v2h-22zM299 29h16v1h-16z"/>
+  <path fill="#aa5896" d="M278 24h24v1h-24zM310 27h28v2h-28zM127 31h52v1h-52zM151 28h16v1h-16z"/>
+  <path fill="#423076" d="M0 32h38v-6h9v-5h11v5h10v5h14v5h27v-4h12v4h11v5h19v6h94v-4h12v-6h21v-6h12v-3h8v4h15v3h17v-7h13v-6h10v-4h14v9h33v39H0z"/>
+  <path fill="#241d50" d="M0 24h26v12h13v-7h9v10h6v-4h17v9h17v-4h10v12h22v-6h8v13h40v-4h13v8h42v-7h21v-4h28v-8h46v-8h15v6h5V30h17v-8h10v7h35v37H0z"/>
+  <path fill="url(#windows)" d="M15 28h9v25h-9zM56 38h14v20H56zM89 42h9v19h-9zM274 46h42v19h-42zM320 37h10v22h-10zM341 32h12v30h-12z"/>
+  <path fill="#141331" d="M0 48h400v2H0z"/>
+  <path fill="url(#viaduct)" d="M0 49h400v17H0z"/>
+  <g id="express">
+    <use href="#train" x="-388"/>
+    <use href="#train" x="92"/>
+  </g>
+  <g>
+    <use href="#pine" transform="translate(9 9) scale(2)"/>
+    <use href="#pine" transform="translate(30 24) scale(1.5)"/>
+    <use href="#pine" x="45" y="38"/>
+    <use href="#pine" x="62" y="47"/>
+    <use href="#pine" x="342" y="50"/>
+    <use href="#pine" x="360" y="37"/>
+    <use href="#pine" transform="translate(380 21) scale(1.6)"/>
+    <use href="#pine" transform="translate(399 7) scale(2)"/>
+  </g>
+</svg>

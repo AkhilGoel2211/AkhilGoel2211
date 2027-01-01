@@ -3,32 +3,36 @@
   <img width="100%" alt="Akhil Goel — a radio telescope watches the stars above a mountain lake" src="assets/observatory.svg">
 </picture>
 
-I work on **Platform & Search at [DevRev](https://devrev.ai/)**. Sometimes I hide things, too.
+Hey, I’m **Akhil**. I work on **Platform & Search at [DevRev](https://devrev.ai/)**.
 
-### Incoming signal
+I read finance books and absurdist fiction. Sometimes it’s hard to tell which is which.
+
+My idea of a good travel guide is someone who starts with “Okay, so there’s this tiny place…”
+
+<a href="https://en.wikivoyage.org/wiki/Special:Random#Eat">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-train.png">
+    <img width="100%" alt="Catch the night train to a surprise Wikivoyage guide" src="assets/night-train.svg">
+  </picture>
+</a>
+
+[Take the night train somewhere new ↗](https://en.wikivoyage.org/wiki/Special:Random#Eat)
+
+**If I had one meal in your city, what should I order?** [Send me a postcard 💌](https://github.com/AkhilGoel2211/AkhilGoel2211/issues/new?title=Postcard+from+%5Bcity%5D&body=If+you+have+one+meal+in+%5Bcity%5D%2C+try+%5Bdish%5D+at+%5Bplace%5D.%0A%0AHere%27s+why%3A+)
+
+<details>
+<summary>A faint signal…</summary>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal.png">
-  <img width="100%" alt="Two groups of radio pulses, tall short tall tall short, then short tall short tall tall" src="assets/signal.svg">
+  <img width="100%" alt="A pocket radio picks up six alternating pulses, starting with a tall one." src="assets/signal.svg">
 </picture>
-
-Two binary numbers. One frequency. Can you tune in?
-
-<details>
-<summary>Need a hint?</summary>
-
-Tall pulses are `1`, short pulses are `0`. Convert each group of five to decimal. Check the last four digits of my GitHub handle.
-
-</details>
-
-<details>
-<summary>Reveal the transmission</summary>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact.png">
-  <img width="100%" alt="An orange cat in a flying saucer beams up a fish" src="assets/contact.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dolphins.png">
+  <img width="100%" alt="Two dolphins leap out of the sea under a starry sky" src="assets/dolphins.svg">
 </picture>
 
-**22.11 MHz** · We’ve made first contact. They want tuna.
+“So long, and thanks for all the fish.”
 
 </details>
