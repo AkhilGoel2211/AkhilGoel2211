@@ -3,9 +3,15 @@
   <img width="100%" alt="Akhil Goel — a radio telescope watches the stars above a mountain lake" src="assets/observatory.svg">
 </picture>
 
-I work on **Platform & Search at [DevRev](https://devrev.ai/)**. I’ll happily talk investing or swap book recommendations.
+Hey, I’m **Akhil**. I work on **Platform & Search at [DevRev](https://devrev.ai/)**.
 
-I like getting to know a place through its food. If I had one meal in your city, what should I order?
+I can lose hours reading about how search engines rank results or why people invest the way they do.
+
+I’m always up for a book recommendation, especially if there’s a little absurdity involved.
+
+When I travel, I like getting to know a place through the people who live there and the food they grew up eating.
+
+**If I had one meal in your city, what should I order?**
 
 <a href="https://en.wikivoyage.org/wiki/Special:Random#Eat">
   <picture>
