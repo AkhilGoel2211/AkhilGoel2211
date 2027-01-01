@@ -9,8 +9,6 @@ I read about financial markets to make sense of the world. Then I pick up Dougla
 
 My idea of a good travel guide is someone who starts with “Okay, so there’s this tiny place…”
 
-**If I had one meal in your city, what should I order?**
-
 <a href="https://en.wikivoyage.org/wiki/Special:Random#Eat">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-train.png">
@@ -18,7 +16,9 @@ My idea of a good travel guide is someone who starts with “Okay, so there’s 
   </picture>
 </a>
 
-[Take the night train ↗](https://en.wikivoyage.org/wiki/Special:Random#Eat) &nbsp; · &nbsp; [Send a postcard](https://github.com/AkhilGoel2211/AkhilGoel2211/issues/new?title=Postcard+from+%5Bcity%5D&body=If+you+have+one+meal+in+%5Bcity%5D%2C+try+%5Bdish%5D+at+%5Bplace%5D.%0A%0AHere%27s+why%3A+)
+[Take the night train to a surprise destination ↗](https://en.wikivoyage.org/wiki/Special:Random#Eat)
+
+**If I had one meal in your city, what should I order?** [Send me a postcard 💌](https://github.com/AkhilGoel2211/AkhilGoel2211/issues/new?title=Postcard+from+%5Bcity%5D&body=If+you+have+one+meal+in+%5Bcity%5D%2C+try+%5Bdish%5D+at+%5Bplace%5D.%0A%0AHere%27s+why%3A+)
 
 <details>
 <summary>Meanwhile, on 42 MHz…</summary>
