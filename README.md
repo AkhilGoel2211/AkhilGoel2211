@@ -5,7 +5,7 @@
 
 Hey, I’m **Akhil**. I work on **Platform & Search at [DevRev](https://devrev.ai/)**.
 
-I read about financial markets to make sense of the world. Then I pick up Douglas Adams for a second opinion.
+My reading list is a mix of books about financial markets and absurdist fiction. Sometimes it’s hard to tell which is which.
 
 My idea of a good travel guide is someone who starts with “Okay, so there’s this tiny place…”
 
@@ -21,18 +21,18 @@ My idea of a good travel guide is someone who starts with “Okay, so there’s 
 **If I had one meal in your city, what should I order?** [Send me a postcard 💌](https://github.com/AkhilGoel2211/AkhilGoel2211/issues/new?title=Postcard+from+%5Bcity%5D&body=If+you+have+one+meal+in+%5Bcity%5D%2C+try+%5Bdish%5D+at+%5Bplace%5D.%0A%0AHere%27s+why%3A+)
 
 <details>
-<summary>Meanwhile, on 42 MHz…</summary>
+<summary>A faint signal…</summary>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal.png">
-  <img width="100%" alt="Incoming signal on 42 MHz. Six pulses alternate between tall and short." src="assets/signal.svg">
+  <img width="100%" alt="A pocket radio picks up six alternating pulses, starting with a tall one." src="assets/signal.svg">
 </picture>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact.png">
-  <img width="100%" alt="An orange cat in a flying saucer beams up a fish" src="assets/contact.svg">
+  <img width="100%" alt="Two dolphins leap out of the sea under a starry sky" src="assets/contact.svg">
 </picture>
 
-“So long, and thanks for all the tuna.”
+“So long, and thanks for all the fish.”
 
 </details>

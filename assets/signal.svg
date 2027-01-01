@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 50" width="1200" height="150" shape-rendering="crispEdges">
-  <title>Incoming signal on 42 MHz</title>
+  <title>A faint signal</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .scan { animation: scan 6s linear infinite }
@@ -44,17 +44,16 @@
   <path fill="url(#grid)" d="M0 0h400v50H0z"/>
   <path stroke="#694780" stroke-dasharray="1 3" d="M144 25H392"/>
   <path fill="#473667" d="M135 8h1v34h-1z"/>
-  <!-- Pixel display: 42 MHz -->
-  <path fill="#85f5cc" d="M12 22h6v6h-6z"/>
-  <g fill="#ffd795" transform="translate(26 11) scale(4)">
-    <path d="M0 0h1v4h2V0h1v4h1v1H4v2H3V5H0z"/>
-    <path d="M6 0h5v4H7v2h4v1H6V3h4V1H6z"/>
-  </g>
-  <g fill="#ffe9d1" transform="translate(78 22) scale(2)">
-    <path d="M0 7V0h1v1h1v1h1V1h1V0h1v7H4V3H3v1H2V3H1v4z"/>
-    <path d="M7 0h1v3h3V0h1v7h-1V4H8v3H7z"/>
-    <path d="M14 2h5v1h-1v1h-1v1h-1v1h3v1h-5V6h1V5h1V4h1V3h-3z"/>
-  </g>
+  <!-- Pocket radio -->
+  <path fill="none" stroke="#fcd59d" stroke-width="2" d="M48 16L29 4"/>
+  <path fill="#ff987a" d="M27 3h4v3h-4zM83 13h9v4h-9z"/>
+  <path fill="#ca516a" d="M36 18h64v25H36z"/>
+  <path fill="#ff936b" d="M36 16h64v24H36z"/>
+  <path fill="#ffdf9a" d="M36 16h64v2H36z"/>
+  <path fill="#302041" d="M40 21h23v15H40zM67 21h29v6H67zM68 30h6v6h-6zM78 30h6v6h-6z"/>
+  <path stroke="#af6271" stroke-width="2" stroke-dasharray="2 2" d="M42 24h19M42 28h19M42 32h19"/>
+  <path fill="#ffda96" d="M69 23h25v1H69zM80 21h2v5h-2zM69 30h4v4h-4zM79 30h4v4h-4z"/>
+  <path fill="#85f5cc" d="M91 31h4v4h-4z"/>
   <use href="#signal" fill="url(#phosphor)"/>
   <g mask="url(#bars)">
     <path class="scan" fill="url(#tail)" d="M-85 0H0v50h-85z"/>
