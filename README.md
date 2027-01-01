@@ -5,11 +5,9 @@
 
 Hey, I’m **Akhil**. I work on **Platform & Search at [DevRev](https://devrev.ai/)**.
 
-I can lose hours reading about how search engines rank results or why people invest the way they do.
+I read about financial markets to make sense of the world. Then I pick up Douglas Adams for a second opinion.
 
-I’m always up for a book recommendation, especially if there’s a little absurdity involved.
-
-When I travel, I like getting to know a place through the people who live there and the food they grew up eating.
+My idea of a good travel guide is someone who starts with “Okay, so there’s this tiny place…”
 
 **If I had one meal in your city, what should I order?**
 
